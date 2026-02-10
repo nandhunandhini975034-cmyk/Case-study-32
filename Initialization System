@@ -1,0 +1,7 @@
+class Init {
+    Init(){ System.out.print("Default "); }
+    Init(int a){ System.out.print(a); }
+    public static void main(String[] args){
+        new Init(); new Init(10);
+    }
+}
